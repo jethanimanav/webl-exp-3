@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: radial-gradient(circle at top left, #0a2a43 0%, #050b14 40%, #02050a 100%),
+                linear-gradient(135deg, #081a2b, #02050a);
+    color: #c9d1d9;
+    min-height: 100vh;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #58a6ff;
+}
+
+nav a {
+    color: #c9d1d9;
+    text-decoration: none;
+    margin-left: 30px;
+}
+
+nav a:hover {
+    color: #58a6ff;
+}
+
+/* HERO */
+.hero {
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.hero-pfp {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 4px solid #58a6ff;
+    box-shadow: 0 0 25px rgba(88,166,255,0.6);
+}
+
+/* TERMINAL */
+.terminal {
+    background-color: #161b22;
+    padding: 30px 40px;
+    border-radius: 8px;
+}
+
+.green {
+    color: #3fb950;
+}
+
+/* ABOUT */
+.about, .skills, .extras, .contact {
+    padding: 80px 60px;
+}
+
+.about h2, .skills h2, .extras h2, .contact h2 {
+    color: #58a6ff;
+    margin-bottom: 30px;
+}
+
+.about-content {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+/* SKILLS */
+.skill {
+    margin-bottom: 20px;
+}
+
+.bar {
+    background-color: #21262d;
+    height: 10px;
+    border-radius: 5px;
+}
+
+.fill {
+    height: 10px;
+    background-color: #58a6ff;
+    border-radius: 5px;
+}
+
+.html { width: 90%; }
+.css { width: 85%; }
+.js { width: 70%; }
+.react { width: 60%; }
+
+/* EXTRAS / DOM */
+.extras-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.extra-box {
+    background-color: #161b22;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #21262d;
+}
+
+.extra-box h3 {
+    color: #58a6ff;
+    margin-bottom: 10px;
+}
+
+button {
+    margin-top: 10px;
+    margin-right: 6px;
+    padding: 8px 14px;
+    background-color: #58a6ff;
+    color: #02050a;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #3b82f6;
+}
+
+ul {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #161b22;
+}

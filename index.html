@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Manav Jethani | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="navbar">
+        <div class="logo">&lt;MJ /&gt;</div>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#dom">DOM</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <img src="profile.png" class="hero-pfp">
+            <div class="terminal">
+                <p><span class="green">$</span> Hello, I am <strong>Manav Jethani</strong></p>
+                <p><span class="green">$</span> B.Tech Student & Web Developer</p>
+                <p><span class="green">$</span> Passionate about building clean web interfaces</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+        <h2>01. About Me</h2>
+        <div class="about-content">
+            <img src="profile.png" class="hero-pfp">
+            <div class="about-text">
+                <p>Hello! I’m Manav Jethani, a B.Tech student and aspiring web developer.</p>
+                <p>I am continuously learning new web technologies and improving my skills.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="skills">
+        <h2>02. My Skills</h2>
+
+        <div class="skill">HTML<div class="bar"><div class="fill html"></div></div></div>
+        <div class="skill">CSS<div class="bar"><div class="fill css"></div></div></div>
+        <div class="skill">JavaScript<div class="bar"><div class="fill js"></div></div></div>
+        <div class="skill">React<div class="bar"><div class="fill react"></div></div></div>
+    </section>
+
+    <!-- DOM MANIPULATION -->
+    <section id="dom" class="extras">
+        <h2>03. DOM Manipulation (Practical No. 3)</h2>
+
+        <div class="extras-grid">
+
+            <!-- Task 1 -->
+            <div class="extra-box">
+                <h3>Change Paragraph Text</h3>
+                <p id="domPara">This is the original paragraph text.</p>
+                <button onclick="changeText()">Change Text</button>
+            </div>
+
+            <!-- Task 2 & 3 -->
+            <div class="extra-box">
+                <h3>Dynamic List</h3>
+                <ul id="itemList"></ul>
+                <button onclick="addItem()">Add Item</button>
+                <button onclick="removeItem()">Remove Last Item</button>
+            </div>
+
+            <!-- Task 4 -->
+            <div class="extra-box">
+                <h3>Change Background Color</h3>
+                <button onclick="changeBg('#0a2a43')">Blue</button>
+                <button onclick="changeBg('#161b22')">Dark</button>
+                <button onclick="changeBg('#02050a')">Black</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+        <h2>04. Contact</h2>
+
+        <p>GitHub:
+            <a href="https://github.com/jethanimanav/Portfolio" target="_blank">
+                github.com/jethanimanav/Portfolio
+            </a>
+        </p>
+
+        <p>LinkedIn:
+            <a href="https://www.linkedin.com/in/manav-jethani-036a793aa/" target="_blank">
+                linkedin.com/in/manav-jethani-036a793aa
+            </a>
+        </p>
+
+        <p>Email:
+            <a href="mailto:jethanimanav02@gmail.com">
+                jethanimanav02@gmail.com
+            </a>
+        </p>
+    </section>
+
+    <footer>
+        © 2026 Manav Jethani | Web Developer
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
